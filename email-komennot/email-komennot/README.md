@@ -1,0 +1,1 @@
+# placeholder md tiedosto että path pysyy samana. Ei kansti salee lisää gittii noit isoja tiedostoja. Voidaa linkkaa esim se drivekansio lopuks.
