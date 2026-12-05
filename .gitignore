@@ -32,3 +32,6 @@ sormenjalkitunnistin/dataset_split/
 
 # ignore test
 sormenjalkitunnistin/test.ipynb
+
+#ignore audio
+email-komennot/email-komennot/*
