@@ -1,0 +1,10 @@
+{
+    "learning_rate": 0.001,
+    "batch_size": 32,
+    "optimizer": "adam",
+    "dropout": 0,
+    "batch_norm": false,
+    "l2": 0,
+    "patience": 60,
+    "max_epochs": 1000
+}
