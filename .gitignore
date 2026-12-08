@@ -18,7 +18,14 @@ venv/
 # Ladatut aineistot
 mnist_data/
 cifar-10-batches-py/
-
+# Ääniteaineistot
+/email-komennot/email-komennot/1_paalle/
+/email-komennot/email-komennot/2_pois/
+/email-komennot/email-komennot/3_uusi-viesti/
+/email-komennot/email-komennot/4_aloita-sanelu/
+/email-komennot/email-komennot/5_lopeta-sanelu/
+/email-komennot/email-komennot/6_laheta/
+/email-komennot/email-komennot/7_peru-lahettaminen/
 dataset_split/
 sormenjalkitunnistin/kuvat/*
 *.weights.h5
