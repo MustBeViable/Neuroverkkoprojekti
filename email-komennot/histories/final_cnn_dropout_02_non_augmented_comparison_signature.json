@@ -1,0 +1,30 @@
+{
+    "config": {
+        "conv_filters": [
+            32,
+            64,
+            64,
+            128,
+            256
+        ],
+        "pool_after": [
+            0,
+            1,
+            2,
+            3
+        ],
+        "dense_units": 64,
+        "dropout": 0.2,
+        "l2": 0.0,
+        "batch_norm": false,
+        "optimizer": "adam",
+        "learning_rate": 0.001,
+        "batch_size": 32,
+        "max_epochs": 1000,
+        "es_patience": 30,
+        "seed": 0
+    },
+    "backend": "torch",
+    "keras_version": "3.16.0.dev2026111703",
+    "training_data": "ed37cf508f071edbe4f37ef5c8476f0e3a5742a7c24f6c48329c97d8ccacc509"
+}
